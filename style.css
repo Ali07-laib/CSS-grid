@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    height: 100vh;
+    /* CSS Grid tillagt här */
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 200px 1fr;
+    grid-template-areas: 
+        "header header"
+        "menu content"
+        "footer footer";
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    grid-area: header;
+}
+
+.menu {
+    background-color: #f0f0f0;
+    padding: 1em;
+    grid-area: menu;
+}
+
+main {
+    padding: 1em;
+    grid-area: content;
+}
+
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    grid-area: footer;
+}
